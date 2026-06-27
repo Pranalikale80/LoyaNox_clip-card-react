@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.clip-circle {
+  clip-path: circle(8px at 88% 9%);
+}
+
+.clip-full {
+  clip-path: circle(100%);
+}
